@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-marca-100: #e8eefb;
+  --color-marca-300: #8fb0f0;
+  --color-marca-500: #0033a0;
+  --color-marca-700: #001a57;
+  --font-titulo: "Trebuchet MS", Arial, sans-serif;
+}
